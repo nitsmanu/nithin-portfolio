@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nithin Karunakaran Thiya | LinguaLeap</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#17222a;font:17px/1.55 system-ui;background:#faf9f6}header,section,nav{padding:4vw 6vw}header{display:flex;justify-content:space-between;gap:2em;font-weight:600}nav{background:#faf9f6;display:flex;gap:2em;padding-block:16px;overflow:auto;position:sticky;top:0;z-index:3;border-block:1px solid #ddd}a{color:inherit;text-decoration:none}nav a:hover{text-decoration:underline}section{scroll-margin-top:63px;background:var(--bg)}h1{font-size:clamp(42px,7vw,116px);line-height:1;letter-spacing:-.065em;margin:24px 0}small{letter-spacing:.13em;font-size:12px;font-weight:700}p{max-width:670px;font-size:clamp(18px,1.5vw,25px)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:4vw;margin:4vw auto}figure{margin:0;min-width:0}img{width:100%;display:block}figure a{display:block;border:7px solid #192029;border-radius:32px;overflow:hidden;box-shadow:0 20px 30px -15px #12212d55;max-width:350px;margin:auto}.web a{max-width:none;aspect-ratio:1.5;border:0;border-top:14px solid #27313b;border-radius:10px;overflow-y:auto;scrollbar-width:thin}.web{grid-template-columns:1fr}.pair{grid-template-columns:2fr 1fr}.pair a{aspect-ratio:auto;max-height:60vw}figcaption{margin-top:24px;max-width:660px}strong{display:block;font-size:20px;margin:0 0 5px} @media(min-width:950px){.apps{grid-template-columns:repeat(4,1fr);gap:2vw}}@media(max-width:650px){.grid{grid-template-columns:1fr;gap:50px}.pair a{max-height:100vw}section{padding-block:44px}header,nav{font-size:14px}}
+.scene{width:100%;margin:36px auto;background-image:url("ui-Directions.png");background-repeat:no-repeat;aspect-ratio:2;background-size:100% auto}.TripNest,.FreshBasket{max-width:512px;aspect-ratio:1;background-size:200% auto}.FreshBasket{background-position:100% 0}.Brindabella{background-position:0 33.33333%}.Kapable{background-position:0 66.66667%}.LinguaLeap{background-position:0 100%}.web a,.pair a{aspect-ratio:auto;max-height:none;overflow:visible}.pair{align-items:start}</style>
+<header><a href="./">← Nithin Karunakaran Thiya</a> <span>Selected interface design · Figma</span></header><nav></nav><main></main>
+<script>
+const active='LinguaLeap';const studies=[
+['TripNest','#e5eff7','Hotel booking','What does a three-night stay actually cost? I designed a four-screen booking flow that takes a traveller from destination photos to an itemised total before payment.',7,[
+['Find a destination','Beach, mountains and city filters let travellers start with the kind of trip they want.'],
+['Compare the stay','I placed the nightly rate beside Book Now and grouped amenities below the resort photograph.'],
+['Choose the dates','Coral marks both ends of the stay. A short line above Continue repeats the dates and night count.'],
+['Check the total','Three nights at $120 plus $36 in taxes and fees bring the total to $396. The payment method sits just below.']]],
+['Brindabella','#e2eeeb','Responsive healthcare website','A family looking for speech therapy needs to know what help is available and how to get in touch. I designed two layouts around those questions.',4,[
+['Desktop','Assessment, Therapy and Groups sit side by side. Each card pairs a short explanation with a link to that service.'],
+['Mobile','I stacked the service cards in the same order and placed the first contact action above the photograph.']]],
+['FreshBasket','#edf4df','Grocery shopping','A shopper may want to add bananas in one tap but check the weight and price of strawberries first. I designed both routes into the same basket.',0,[
+['First visit','A single basket photograph introduces the service. Returning shoppers have a separate login link.'],
+['Quick add','Each bestseller has a green plus beside its price. The offer uses a separate area above the categories.'],
+['Check the pack','A close view of the fruit leads into the pack weight, rating and price. Shoppers can choose a quantity before adding it.'],
+['Review the order','The quantity controls repeat on each row. Delivery and subtotal appear together above checkout.']]],
+['LinguaLeap','#eee8fc','Language learning landing page','I used a lesson preview to show what ten minutes of practice could look like. A yellow action button stands out against deep violet, while the sample conversation gives the promise a concrete example.',11,[
+['From lesson to plan','The page moves from a speaking exercise to lesson features, available languages and a side-by-side comparison of free and premium plans.']]],
+['Kapable','#f1e7da','Executive education landing page','I organised a long programme page around the questions a senior professional might ask before booking a conversation. Who is this for? What happens in the first session? What does it cost?',6,[
+['A path through a long page','I alternated cream and dark sections to separate programme fit, testimonials, the diagnostic session and fees. FAQs sit just before the enquiry form.']]]];
+for(const [i,[name,bg,type,intro,start,items]] of studies.entries()){
+document.querySelector('nav').innerHTML+='<a href="'+name+'.html">'+name+'</a>';
+if(name!==active)continue;let web=items.length!=4;
+document.querySelector('main').innerHTML+='<section style="--bg:'+bg+'" id="'+name+'"><small>CONCEPT STUDY</small><h1>'+name+'</h1><b>'+type+'</b><p>'+intro+'</p><div role="img" aria-label="'+name+' device mockup" class="scene '+name+'"></div>'+(web?'Open the design for a closer look.':'Open any screen for a closer look.')+'<div class="grid '+(web?'web':'apps')+(items.length==2?' pair':'')+'">'+items.map(([title,copy],j)=>{let path="ui-"+(start+j)+(web?'.jpg':'.png');return '<figure><a target="_blank" rel="noopener" href="'+path+'"><img alt="'+name+' '+title+'" src="'+path+'"></a><figcaption><strong>'+title+'</strong>'+copy+'</figcaption></figure>'}).join('')+'</div></section>'}
+</script></html>
+
+<script>if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()</script>

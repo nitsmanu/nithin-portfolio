@@ -563,7 +563,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       const record = projectButton(piece.key,"","record");
       const arrow = element("span","↗");
       arrow.setAttribute("aria-hidden","true");
-      record.append(image(piece),element("strong",piece.title),arrow);
+      record.append(image({key: piece.covers?.[0] ?? piece.key}),element("strong",piece.title),arrow);
       group.append(record);
     }
     $("groups").append(group);
